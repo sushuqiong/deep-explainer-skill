@@ -1,5 +1,17 @@
 # Changelog
 
+## v0.1.1
+
+- `scripts/figure_canvas.py` now selects an installed CJK font (Microsoft YaHei,
+  SimHei, Noto Sans CJK SC and fallbacks) instead of relying on matplotlib's
+  default Verdana, which has no Chinese glyphs on a fresh Windows install.
+- Renderer "Glyph ... missing from font" warnings are captured in `report()`
+  alongside bounds warnings, so G2's stop condition actually fires on missing
+  glyphs. `CN_FONT` is reported by the command-line smoke test.
+- Documentation updated to match the implementation. Verified with Python
+  3.13.12 + matplotlib 3.11.2 (Chinese labels, zero glyph warnings) and with
+  the ASCII-only CI smoke test.
+
 ## v0.1.0
 
 - Initial public release as a companion to `ai-knowledge-writing-skill`.

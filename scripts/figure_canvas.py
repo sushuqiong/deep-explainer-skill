@@ -10,9 +10,23 @@ Offline, deterministic, no network. Usage:
 """
 from __future__ import annotations
 import os
+import warnings
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib import font_manager
+
+# A bare matplotlib install defaults to Verdana/DejaVu Sans on many Windows
+# setups, which has no CJK glyphs. Pick an installed CJK font when available so
+# Chinese labels never turn into boxes; CI hosts without one still run the
+# ASCII-only smoke test through DejaVu Sans.
+_CJK_CANDIDATES = ["Microsoft YaHei", "SimHei", "Noto Sans CJK SC",
+                   "Source Han Sans SC", "WenQuanYi Micro Hei"]
+_installed = {f.name for f in font_manager.fontManager.ttflist}
+CN_FONT = next((f for f in _CJK_CANDIDATES if f in _installed), None)
+plt.rcParams["font.family"] = "sans-serif"
+plt.rcParams["font.sans-serif"] = ([CN_FONT] if CN_FONT else []) + ["DejaVu Sans"]
+plt.rcParams["axes.unicode_minus"] = False
 
 BG = "#0B1626"; GRID = "#25436B"; AXIS = "#7FA6D9"
 WHITE = "#EAF2FB"; SUB = "#9FB3CC"; DIM = "#5C7391"
@@ -65,9 +79,15 @@ def arrow(ax, x0, y0, x1, y1, c=CYAN, lw=2.0):
 
 
 def finish(fig, ax, path, overlap_threshold=0.004):
-    """Check bounds and text overlap, then save the PNG."""
-    fig.canvas.draw()
-    r = fig.canvas.get_renderer()
+    """Check glyphs, bounds and text overlap, then save the PNG."""
+    with warnings.catch_warnings(record=True) as caught:
+        warnings.simplefilter("always")
+        fig.canvas.draw()
+        r = fig.canvas.get_renderer()
+    for wm in caught:
+        msg = str(wm.message)
+        if "missing from font" in msg or "Glyph" in msg:
+            _WARN.append((path, "glyph", msg[:120]))
     W, H = fig.get_figwidth() * DPI, fig.get_figheight() * DPI
     boxes = []
     for tx in ax.texts:
@@ -85,12 +105,19 @@ def finish(fig, ax, path, overlap_threshold=0.004):
                 _OVERLAP.append((path, a[0][:24], b[0][:24],
                                  round(ix, 3), round(iy, 3)))
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
-    fig.savefig(path, dpi=DPI, facecolor=BG)
+    with warnings.catch_warnings(record=True) as caught2:
+        warnings.simplefilter("always")
+        fig.savefig(path, dpi=DPI, facecolor=BG)
+    for wm in caught2:
+        msg = str(wm.message)
+        if ("missing from font" in msg or "Glyph" in msg) and \
+                (path, "glyph", msg[:120]) not in _WARN:
+            _WARN.append((path, "glyph", msg[:120]))
     plt.close(fig)
 
 
 def report():
-    """Return (bounds_warnings, overlap_pairs); both should be empty."""
+    """Return (glyph_or_bounds_warnings, overlap_pairs); both should be empty."""
     return list(_WARN), list(_OVERLAP)
 
 
@@ -102,5 +129,6 @@ if __name__ == "__main__":
     T(ax, 0.5, 0.5, "Concept -> structure -> boundary", CYAN, 16)
     finish(fig, ax, out)
     w, o = report()
-    print("BOUNDS_WARN", len(w), "OVERLAP", len(o))
+    print("CN_FONT", CN_FONT or "none (ASCII-only fallback)")
+    print("WARN", len(w), "OVERLAP", len(o))
     print("SAVED", out)

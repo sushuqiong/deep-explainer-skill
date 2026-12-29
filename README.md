@@ -6,7 +6,7 @@
 
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-SKILL.md-0f766e)](SKILL.md)
 [![Validate](https://github.com/sushuqiong/deep-explainer-skill/actions/workflows/validate.yml/badge.svg)](https://github.com/sushuqiong/deep-explainer-skill/actions/workflows/validate.yml)
-[![Release](https://img.shields.io/badge/release-v0.1.0-c85d4a)](https://github.com/sushuqiong/deep-explainer-skill/releases/tag/v0.1.0)
+[![Release](https://img.shields.io/badge/release-v0.1.1-c85d4a)](https://github.com/sushuqiong/deep-explainer-skill/releases/tag/v0.1.1)
 [![Pages](https://img.shields.io/badge/docs-GitHub%20Pages-315f8a)](https://sushuqiong.github.io/deep-explainer-skill/)
 [![License](https://img.shields.io/badge/code-MIT-b7791f)](LICENSE)
 [![Privacy](https://img.shields.io/badge/offline-no%20telemetry-5f6d69)](SECURITY.md)

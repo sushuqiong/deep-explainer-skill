@@ -47,6 +47,14 @@ check marks and mathematical angle brackets. Prefer `U1`, `U2`, `x_i`, `a_i`,
 `|u.v| <= |u||v|` and plain words. A missing-glyph warning in the renderer is a
 delivery failure, not a cosmetic note.
 
+`scripts/figure_canvas.py` picks an installed CJK font automatically
+(`Microsoft YaHei`, `SimHei`, `Noto Sans CJK SC`, `Source Han Sans SC`,
+`WenQuanYi Micro Hei`) and falls back to `DejaVu Sans` on hosts without one;
+`CN_FONT` reports the choice. The framework also captures matplotlib's
+`Glyph ... missing from font` warnings into `report()` together with bounds
+warnings, so a missing glyph satisfies the G2 stop condition instead of only
+printing a console warning. On a host with no CJK font, use ASCII-only labels.
+
 ## Display size
 
 In DOCX the figure is displayed at a fixed width so captions and page breaks stay
