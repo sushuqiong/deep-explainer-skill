@@ -2,7 +2,7 @@
 
     python scripts/verify_docx_batch.py --md article.md --docx article.docx \
         --figs figs/01.png figs/02.png [--max-chars 1500] [--extent 560 381] \
-        [--terms 净获益 阈值概率] [--banned 杀手锏] [--declaration 原创示意图]
+        [--terms 净获益 阈值概率] [--banned "<word>"] [--declaration 原创示意图]
 
 Deterministic and offline. Prints a receipt and exits non-zero on any failure.
 """
