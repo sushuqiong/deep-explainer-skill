@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="An Agent Skill for non-obvious topic selection, original geometric figures, adversarial scientific review and batch-verified illustrated DOCX delivery.">
+<meta name="theme-color" content="#f5f7f9">
+<title>Deep Explainer Skill</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body id="top">
+<a class="skip" href="#gates">Skip to the four gates</a>
+<header class="topbar"><div class="shell topbar-inner"><a class="brand" href="#top">Deep Explainer<small>TOPIC DEPTH × ORIGINAL FIGURES</small></a><nav class="nav" aria-label="Main navigation"><a href="#gates">Gates</a><a href="#pipeline">Pipeline</a><a href="#cases">Cases</a><a href="#boundary">Boundary</a><a href="#verify">Verification</a><a href="#install">Install</a><a class="collection" href="https://sushuqiong.github.io/agent-skills-showcase/" lang="en">Collection</a><a class="language" href="index.html">中文</a><a class="version" href="https://github.com/sushuqiong/deep-explainer-skill/releases/tag/v0.1.0">v0.1.0</a></nav></div></header>
+<main>
+<section class="shell hero"><div class="hero-grid">
+  <div>
+    <p class="kicker">AGENT SKILL / FOUR PRODUCTION GATES</p>
+    <h1>Make deep explainers<br><span>checkable deliverables.</span></h1>
+    <p class="lead">Non-obvious topic selection, original geometric figures, an adversarial scientific-wording audit, and batch-verified illustrated DOCX. It complements <a href="https://github.com/sushuqiong/ai-knowledge-writing-skill">ai-knowledge-writing-skill</a>: that skill handles sources, workflow and privacy; this one handles topic depth, figures and wording.</p>
+    <div class="hero-actions"><a class="btn primary" href="#cases">Browse 8 cases ↓</a><a class="btn" href="https://github.com/sushuqiong/deep-explainer-skill">Repository ↗</a></div>
+    <dl class="metrics"><div><dt>04</dt><dd>non-skippable gates</dd></div><div><dt>08</dt><dd>audited sources</dd></div><div><dt>48</dt><dd>original figures (source batch)</dd></div><div><dt>12</dt><dd>manual eval cases</dd></div></dl>
+  </div>
+  <div class="hero-art"><span class="chip">ORIGINAL / GEOMETRIC</span><img src="assets/cases/A.png" alt="Original geometric diagram comparing two causal paths"><p>1014 × 690 · shared canvas · redrawn from concept · not a frame grab</p></div>
+</div></section>
+
+<section class="band paper" id="gates"><div class="shell">
+  <div class="section-head"><div><p class="eyebrow">THE FOUR GATES</p><h2>Four gates</h2><p>Each gate has a hard stop condition. Do not advance while one is unmet.</p></div></div>
+  <div class="gate-grid">
+    <article class="gate g1"><h3>G1 Topic depth</h3><p>Mechanism not definition, non-introductory, nameable boundary, distinct within the batch.</p><span class="stop">Stop: a basic topic, or two topics sharing a failure mode.</span></article>
+    <article class="gate g2"><h3>G2 Original figures</h3><p>Six figure roles, shared canvas, geometric redraw, glyph/bounds/overlap checks.</p><span class="stop">Stop: missing glyphs, out-of-bounds text, overlap or non-uniform size.</span></article>
+    <article class="gate g3"><h3>G3 Scientific audit</h3><p>Concept-confusion pairs, no invented numbers, preconditions next to claims.</p><span class="stop">Stop: a claim cannot carry its required precondition.</span></article>
+    <article class="gate g4"><h3>G4 Batch delivery</h3><p>Deterministic checks on image order, extent, captions, sections and body characters.</p><span class="stop">Stop: any failed check; a successful save is not delivery.</span></article>
+  </div>
+  <div class="steps">
+    <div class="step"><b>Light core</b><p>SKILL.md keeps triggers, routing and hard gates only.</p></div>
+    <div class="step"><b>Deep references</b><p>Rules load progressively from references/.</p></div>
+    <div class="step"><b>Offline tools</b><p>Scripts never browse or call a model.</p></div>
+    <div class="step"><b>Explicit scope</b><p>Automated, manual and external verification are separate.</p></div>
+  </div>
+</div></section>
+
+<section class="shell band" id="pipeline"><div class="section-head"><div><p class="eyebrow">PRODUCTION PIPELINE</p><h2>From topics to a receipt</h2><p>Every step leaves an inspectable intermediate result.</p></div></div>
+<img class="flow-visual" src="assets/workflow.svg" alt="Pipeline from novelty test to verification receipt"></section>
+
+<section class="band paper" id="cases"><div class="shell">
+  <div class="section-head"><div><p class="eyebrow">WORKED EXAMPLES</p><h2>Eight delivered cases</h2><p>One original geometric thumbnail and one audited Markdown source per article. Filter by axis or search a concept.</p></div></div>
+  <div class="toolbar">
+    <div class="filters" role="group" aria-label="Filter by axis">
+      <button class="filter active" data-filter="all" aria-pressed="true">All <span>8</span></button>
+      <button class="filter" data-filter="design" aria-pressed="false">Design <span>2</span></button>
+      <button class="filter" data-filter="structure" aria-pressed="false">Data structure <span>2</span></button>
+      <button class="filter" data-filter="evaluation" aria-pressed="false">Evaluation <span>2</span></button>
+      <button class="filter" data-filter="reporting" aria-pressed="false">Reporting <span>2</span></button>
+    </div>
+    <label class="search"><span class="sr-only">Search cases</span><input id="search" type="search" autocomplete="off"><kbd>/</kbd></label>
+  </div>
+  <p class="result-count" id="result-count" aria-live="polite">Showing 8 / 8 cases</p>
+  <div class="case-grid" id="case-grid"></div>
+  <div class="empty" id="empty" hidden><b>No matching cases</b><p>Try a shorter keyword or clear the filter.</p><button class="btn" id="reset" type="button">Reset</button></div>
+  <noscript><p>Filtering needs JavaScript. Browse the <a href="https://github.com/sushuqiong/deep-explainer-skill/tree/main/examples/articles">eight sources</a> directly.</p></noscript>
+</div></section>
+
+<section class="shell band" id="boundary"><div class="section-head"><div><p class="eyebrow">COMPLEMENT, NOT DUPLICATE</p><h2>Boundary with the writing skill</h2><p>Published separately so both core files stay light, and so neither restates the other.</p></div></div>
+<div class="split">
+  <div class="panel"><h3>Which one</h3><table><thead><tr><th>Request</th><th>Route</th></tr></thead><tbody>
+    <tr><td>Turn material or a paper into one article; verify changing claims; privacy audit</td><td>ai-knowledge-writing-skill</td></tr>
+    <tr><td>A batch of deep topics with original figures and illustrated DOCX</td><td>This skill</td></tr>
+    <tr><td>Several articles, no figures</td><td>Writing skill + topic-map.md</td></tr>
+    <tr><td>One paragraph of statistical wording</td><td>scientific-audit.md only</td></tr>
+  </tbody></table></div>
+  <div class="panel"><h3>Deliberately not repeated</h3><ul>
+    <li>Seven-step workflow and five workbench lanes</li>
+    <li>Source mapping, evidence grading, fact boundaries</li>
+    <li>Privacy review, metadata and link scrubbing</li>
+    <li>Task selector and the concept-explainer recipe</li>
+    <li>JSON-schema, image-free render_docx.py route</li>
+  </ul><p class="note">The only real overlap is DOCX: the existing skill renders image-free JSON; this one renders <code>%%IMG%%</code> Markdown and checks image order and displayed extent. For an image-free Word, use the existing skill.</p></div>
+</div></section>
+
+<section class="band paper" id="verify"><div class="shell">
+  <div class="section-head"><div><p class="eyebrow">VERIFICATION SCOPE</p><h2>Verification and limits</h2><p>No passing claim for a check that was not run.</p></div></div>
+  <div class="verify-grid">
+    <article class="verify"><h3>Automated</h3><p>Package structure, links, case count, figure format and uniform size, DOCX image/text consistency, unit tests.</p></article>
+    <article class="verify"><h3>Manual evaluation</h3><p>12 behaviour cases in <code>evals/cases.json</code> with a rubric; specifications, not automated tests.</p></article>
+    <article class="verify"><h3>Not covered</h3><p>Visual aesthetics, reading comprehension, source fact-checking, and literature-novelty search.</p></article>
+  </div>
+</div></section>
+
+<section class="shell band" id="install"><div class="section-head"><div><p class="eyebrow">30-SECOND START</p><h2>Install and validate</h2><p>The instructions need no dependencies; the optional tools are local scripts.</p></div></div>
+<div class="install">
+  <pre class="code-block"><code>npx skills add sushuqiong/deep-explainer-skill --skill deep-explainer-skill -g -y</code></pre>
+  <pre class="code-block"><code>python scripts/validate_package.py
+python scripts/check_figures.py --dir assets/cases
+python -m unittest discover -s tests -v</code></pre>
+</div>
+<div style="margin-top:14px"><pre class="code-block"><code data-prompt>Use $deep-explainer-skill for a batch of eight in-depth Chinese explainers on data analysis, medical AI and bioinformatics, with original geometric figures, a scientific wording audit and verified illustrated DOCX delivery.</code></pre>
+<button class="btn" type="button" data-copy style="margin-top:10px">Copy prompt</button><div class="copy-status" aria-live="polite" data-copy-status></div></div>
+</section>
+</main>
+<footer class="footer"><div class="shell footer-inner"><span>Deep Explainer Skill · no backend, no telemetry, no auto-upload · code MIT / figures CC BY 4.0</span><span><a href="https://github.com/sushuqiong/deep-explainer-skill/blob/main/SECURITY.md">Security</a> · <a href="https://github.com/sushuqiong/deep-explainer-skill">GitHub</a> · <a href="index.html">中文</a></span></div></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

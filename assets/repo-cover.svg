@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" role="img" aria-labelledby="t d">
+<title id="t">Deep Explainer Skill</title><desc id="d">四道门禁：深度选题、原创几何配图、科学口径复核、批量图文验收</desc>
+<rect width="880" height="330" fill="#f5f7f9"/>
+<rect x="0" y="0" width="880" height="4" fill="#315f8a"/>
+<g font-family="Inter, 'Microsoft YaHei', sans-serif">
+<text x="42" y="52" fill="#315f8a" font-size="12" font-weight="700" letter-spacing="3">AGENT SKILL / PRODUCTION GATES</text>
+<text x="42" y="94" fill="#17232f" font-size="30" font-weight="800">深度图文科普生产包</text>
+<text x="42" y="124" fill="#5d6d7c" font-size="14">选题不落基础题 · 图按概念重绘 · 口径可对抗性检查 · Word 可验收</text>
+</g>
+<g font-family="Inter, 'Microsoft YaHei', sans-serif">
+<g fill="#ffffff" stroke="#d3dce4">
+<rect x="42" y="158" width="186" height="126" rx="4"/>
+<rect x="246" y="158" width="186" height="126" rx="4"/>
+<rect x="450" y="158" width="186" height="126" rx="4"/>
+<rect x="654" y="158" width="186" height="126" rx="4"/>
+</g>
+<rect x="42" y="158" width="186" height="4" fill="#315f8a"/>
+<rect x="246" y="158" width="186" height="4" fill="#2d7d8c"/>
+<rect x="450" y="158" width="186" height="4" fill="#b9703f"/>
+<rect x="654" y="158" width="186" height="4" fill="#6b7681"/>
+<g fill="#17232f" font-size="15" font-weight="700">
+<text x="60" y="192">G1 深度选题</text><text x="264" y="192">G2 原创几何配图</text>
+<text x="468" y="192">G3 科学口径复核</text><text x="672" y="192">G4 批量图文验收</text></g>
+<g fill="#5d6d7c" font-size="12">
+<text x="60" y="218">机制 · 非入门 · 可名边界</text><text x="60" y="238">批内不同质</text>
+<text x="264" y="218">六角色 · 统一画布</text><text x="264" y="238">缺字 / 越界 / 互压为零</text>
+<text x="468" y="218">概念混淆对</text><text x="468" y="238">前提与结论同行</text>
+<text x="672" y="218">图序 · 尺寸 · 图注</text><text x="672" y="238">源稿字符核对</text></g>
+</g>
+<g stroke="#9fb3cc" stroke-width="1.4" fill="none">
+<path d="M230 221 h14"/><path d="M434 221 h14"/><path d="M638 221 h14"/>
+</g>
+<g fill="#0B1626"><rect x="42" y="298" width="12" height="12"/><rect x="60" y="298" width="12" height="12" fill="#4CC9F0"/><rect x="78" y="298" width="12" height="12" fill="#FFD15C"/></g>
+<text x="102" y="309" fill="#5d6d7c" font-size="11" font-family="Inter, sans-serif">ORIGINAL GEOMETRIC FIGURES · OFFLINE · NO TELEMETRY</text>
+</svg>

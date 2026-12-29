@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deep Explainer"
+  short_description: "Non-obvious topics, original geometric figures and batch-verified illustrated DOCX"
+  default_prompt: "Use $deep-explainer-skill to produce a batch of in-depth Chinese science explainers on [domain], with original geometric figures, a scientific wording audit and verified illustrated DOCX delivery."

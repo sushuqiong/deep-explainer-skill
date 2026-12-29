@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 190" role="img" aria-labelledby="wt wd">
+<title id="wt">四道门禁流程</title><desc id="wd">选题四问、六角色配图、概念混淆对复核、Markdown 占位、DOCX 构建、对抗性验收、验收回执</desc>
+<rect width="1080" height="190" fill="#ffffff"/>
+<g font-family="Inter, 'Microsoft YaHei', sans-serif">
+<g fill="#e8f0f8" stroke="#d3dce4"><rect x="20" y="58" width="132" height="66" rx="4"/></g>
+<g fill="#e3f1f2" stroke="#d3dce4"><rect x="176" y="58" width="132" height="66" rx="4"/></g>
+<g fill="#fbeade" stroke="#d3dce4"><rect x="332" y="58" width="132" height="66" rx="4"/></g>
+<g fill="#eef1f4" stroke="#d3dce4"><rect x="488" y="58" width="132" height="66" rx="4"/></g>
+<g fill="#eef1f4" stroke="#d3dce4"><rect x="644" y="58" width="132" height="66" rx="4"/></g>
+<g fill="#e8f0f8" stroke="#d3dce4"><rect x="800" y="58" width="132" height="66" rx="4"/></g>
+<g fill="#e3f1f2" stroke="#d3dce4"><rect x="956" y="58" width="104" height="66" rx="4"/></g>
+<g fill="#17232f" font-size="13" font-weight="700" text-anchor="middle">
+<text x="86" y="86">选题四问</text><text x="242" y="86">六角色配图</text>
+<text x="398" y="86">混淆对复核</text><text x="554" y="86">%%IMG%% 源稿</text>
+<text x="710" y="86">DOCX 构建</text><text x="866" y="86">对抗性验收</text><text x="1008" y="86">验收回执</text></g>
+<g fill="#5d6d7c" font-size="11" text-anchor="middle">
+<text x="86" y="106">G1</text><text x="242" y="106">G2</text><text x="398" y="106">G3</text>
+<text x="554" y="106">G4</text><text x="710" y="106">G4</text><text x="866" y="106">G4</text><text x="1008" y="106">范围与限制</text></g>
+</g>
+<g stroke="#9fb3cc" stroke-width="1.5" fill="none" marker-end="url(#ah)">
+<path d="M154 91 h18"/><path d="M310 91 h18"/><path d="M466 91 h18"/>
+<path d="M622 91 h18"/><path d="M778 91 h18"/><path d="M934 91 h18"/>
+</g>
+<defs><marker id="ah" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 l7 3.5 l-7 3.5" fill="#9fb3cc"/></marker></defs>
+<text x="20" y="32" fill="#315f8a" font-size="12" font-weight="700" font-family="Inter, sans-serif" letter-spacing="2">PRODUCTION PIPELINE</text>
+<text x="20" y="162" fill="#5d6d7c" font-size="11" font-family="Inter, 'Microsoft YaHei', sans-serif">每一步都有可检查的中间结果；任一门禁未通过即停止，不以文件保存成功代替交付。</text>
+</svg>
